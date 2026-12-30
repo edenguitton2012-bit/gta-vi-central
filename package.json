@@ -1,0 +1,22 @@
+{
+  "name": "gta6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2",
+    "leaflet": "^1.9.4",
+    "web-push": "^3.6.7"
+  },
+  "type": "module",
+  "private": true
+}

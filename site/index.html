@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>GTA VI CENTRAL</title>
+<meta name="claude:search" content="GTA VI CENTRAL, application de fan non officielle en français sur GTA 6. Actus, glitchs, carte schématique, guide des fins, indices, personnages et favoris, style néon Vice City.">
+<meta name="theme-color" content="#07040a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GTA VI CENTRAL">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="top"><div><h1>GTA <b>VI</b> CENTRAL</h1><small id="sync">Application de fan non officielle</small></div><button id="refresh" aria-label="Actualiser">↻</button></header>
+<main id="view"></main>
+<nav id="nav">
+ <a href="#actus" data-t="actus"><i>📰</i>Actus</a>
+ <a href="#glitchs" data-t="glitchs"><i>⚡</i>Glitchs</a>
+ <a href="#carte" data-t="carte"><i>🗺️</i>Carte</a>
+ <a href="#fin" data-t="fin"><i>🏆</i>Fin</a>
+ <a href="#plus" data-t="plus"><i>✨</i>Plus</a>
+</nav>
+<div id="sheet" hidden><div class="back"></div><div class="panel"><button class="close" aria-label="Fermer">✕</button><div id="sheetbody"></div></div></div>
+<div id="toast" hidden></div>
+<script src="vendor/leaflet.js"></script>
+<script src="data/content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1983 @@
+{
+ "updated": "2026-12-30",
+ "news": [
+  {
+   "id": "n-vignette",
+   "type": "leak",
+   "date": "2026-12-30",
+   "title": "Une option pour réduire le vignettage trouvée dans les fichiers",
+   "text": "Des dataminers ont repéré un réglage caché pour atténuer le vignettage, et un autre lié au filtre jaune. Rockstar n'a rien annoncé.",
+   "src": [
+    {
+     "n": "Vice",
+     "u": "https://www.vice.com/en/article/gta-6-update-leak-new-graphics-settings/"
+    },
+    {
+     "n": "PlayStation LifeStyle",
+     "u": "https://www.playstationlifestyle.net/2026/12/30/gta-6-ps5-update-vignetting-change-leak"
+    }
+   ]
+  },
+  {
+   "id": "n-relation",
+   "type": "leak",
+   "date": "2026-12-30",
+   "title": "Relation Jason/Lucia : des réglages durcis en silence ?",
+   "text": "Selon le dataminer Tez2, le patch 1.003.001 aurait réduit des points de relation et raccourci le délai avant qu'ils baissent. Non confirmé par Rockstar.",
+   "src": [
+    {
+     "n": "AroundPrague",
+     "u": "https://aroundprague.cz/en/news/us/gta-6-patch-makes-jason-and-lucias-relationship-harder-to-keep-dataminer-says"
+    }
+   ]
+  },
+  {
+   "id": "n-armure",
+   "type": "presse",
+   "date": "2026-12-26",
+   "title": "Un bug de gilet pare-balles déshabillerait Jason",
+   "text": "Un bug lié au gilet pare-balles est signalé par des joueurs.",
+   "src": [
+    {
+     "n": "VGTimes",
+     "u": "https://vgtimes.com/games/gta-6/news/"
+    }
+   ]
+  },
+  {
+   "id": "n-psblog",
+   "type": "presse",
+   "date": "2026-12-18",
+   "title": "GTA VI élu meilleur jeu PS5 2026 par les lecteurs du PS Blog",
+   "text": "Lucia et Jason prennent aussi les deux premières places des meilleurs nouveaux personnages.",
+   "src": [
+    {
+     "n": "Vice Signal",
+     "u": "https://www.gta-6-online.com/news"
+    }
+   ]
+  },
+  {
+   "id": "n-ost",
+   "type": "officiel",
+   "date": "2026-12-11",
+   "title": "La bande originale de Justice est disponible",
+   "text": "Rockstar annonce la sortie de Grand Theft Auto VI: Original Score.",
+   "src": [
+    {
+     "n": "Rockstar Newswire",
+     "u": "https://www.rockstargames.com/newswire"
+    },
+    {
+     "n": "Rockstar (FR)",
+     "u": "https://www.rockstargames.com/fr/newswire?hash=19YUByB"
+    }
+   ]
+  },
+  {
+   "id": "n-tga",
+   "type": "presse",
+   "date": "2026-12-10",
+   "title": "Game of the Year aux Game Awards",
+   "text": "GTA VI remporte le titre de jeu de l'année et 8 récompenses au total.",
+   "src": [
+    {
+     "n": "GTA Rocks",
+     "u": "https://gtarocks.com/en/news"
+    }
+   ]
+  },
+  {
+   "id": "n-online",
+   "type": "rumeur",
+   "date": "2026-12-09",
+   "title": "GTA 6 Online : pas avant l'été 2027 ?",
+   "text": "Kotaku rapporte un lancement visé environ six mois après le jeu. Rockstar n'a annoncé aucun mode en ligne.",
+   "src": [
+    {
+     "n": "Eastern Herald",
+     "u": "https://easternherald.com/2026/12/20/gta-vi-online-is-still-unannounced-and-the-loudest-rumors-are-the-weakest/"
+    }
+   ]
+  },
+  {
+   "id": "n-patch",
+   "type": "presse",
+   "date": "2026-12-08",
+   "title": "Patch 1.003.001 : missions bloquées corrigées",
+   "text": "Le correctif débloque Fully Catered, Power Play et The Cartel Heist. Des joueurs constatent qu'il supprime aussi l'ancien glitch d'argent, sans mention dans les notes.",
+   "src": [
+    {
+     "n": "GTA 6 Updates",
+     "u": "https://gta6updates.net/"
+    },
+    {
+     "n": "Vice",
+     "u": "https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/"
+    }
+   ]
+  },
+  {
+   "id": "n-store",
+   "type": "officiel",
+   "date": "2026-12-03",
+   "title": "Nouveautés de la collection GTA VI au Rockstar Store",
+   "text": "Rockstar présente de nouveaux articles dérivés.",
+   "src": [
+    {
+     "n": "Rockstar Newswire",
+     "u": "https://www.rockstargames.com/newswire"
+    }
+   ]
+  },
+  {
+   "id": "n-sortie",
+   "type": "officiel",
+   "date": "2026-11-19",
+   "title": "Grand Theft Auto VI est disponible",
+   "text": "Sortie sur PS5 et Xbox Series X|S.",
+   "src": [
+    {
+     "n": "Rockstar Newswire",
+     "u": "https://www.rockstargames.com/newswire"
+    }
+   ]
+  },
+  {
+   "id": "n-pc",
+   "type": "rumeur",
+   "date": "2026-10-13",
+   "title": "Version PC : une fenêtre janvier–mars 2027 évoquée",
+   "text": "GamesBeat cite des sources anonymes. Aucune version PC ni date n'est annoncée par Rockstar.",
+   "src": [
+    {
+     "n": "Hypebeast",
+     "u": "https://hypebeast.com/2026/12/take-two-confirms-grand-theft-auto-6-pc-release"
+    },
+    {
+     "n": "Code for Gaming",
+     "u": "https://codeforgaming.com/pc-release-and-online/"
+    }
+   ]
+  }
+ ],
+ "glitches": [
+  {
+   "id": "g-echelle",
+   "cat": "argent",
+   "title": "Duplication à l'échelle (solo)",
+   "status": "ok",
+   "checked": "2026-12-28",
+   "summary": "Le contenu d'un sac de butin augmente quand on le ramasse puis qu'on grimpe aussitôt. Gains rapportés : environ 170 000 à 300 000 $ par sac.",
+   "need": [
+    "Un sac de butin rempli",
+    "Une échelle (ex. près de Crosstown Cutz, nord de Vice City)"
+   ],
+   "steps": [
+    "Sauvegarde manuellement.",
+    "Remplis un sac de butin.",
+    "Place-toi à gauche de l'échelle.",
+    "Pose le sac depuis la roue des objets.",
+    "Tourne-toi, dos à l'échelle, puis ramasse le sac.",
+    "Pousse vers l'échelle avant la fin de l'animation de ramassage.",
+    "Vérifie la valeur du sac et recommence."
+   ],
+   "warn": "Un testeur a vu un sac retomber vers 180 000 $ en insistant trop.",
+   "src": [
+    {
+     "n": "Stealthy Gaming",
+     "u": "https://stealthygaming.com/gta-6-money-glitch/"
+    },
+    {
+     "n": "Vice City Hustle",
+     "u": "https://www.vicecityhustle.com/guides/gta-6-money-glitches"
+    }
+   ],
+   "place": "gl-echelle"
+  },
+  {
+   "id": "g-passer",
+   "cat": "duplication",
+   "title": "Duplication « passer le sac »",
+   "status": "ok",
+   "checked": "2026-12-28",
+   "summary": "Deux passages de sac enchaînés entre Jason et Lucia doublent son contenu.",
+   "need": [
+    "Chapitre 2 ou plus",
+    "Jason et Lucia ensemble",
+    "Un sac de butin"
+   ],
+   "steps": [
+    "Sauvegarde manuellement.",
+    "Place-toi près d'un mur ou d'une voiture.",
+    "Flèche droite, puis « Passer le sac ».",
+    "Mets-toi aussitôt à couvert (ou accroupi).",
+    "Relance un second passage avant la fin du premier.",
+    "Change de personnage et vérifie que la valeur a doublé."
+   ],
+   "warn": "Le timing est serré.",
+   "src": [
+    {
+     "n": "Stealthy Gaming",
+     "u": "https://stealthygaming.com/gta-6-money-glitch/"
+    },
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/how-to-do-the-new-gta-6-money-duplication-glitch-after-patch-crouch-method/"
+    }
+   ],
+   "place": null
+  },
+  {
+   "id": "g-hotdog",
+   "cat": "argent",
+   "title": "Sac près du stand à hot-dogs (Emerald Springs)",
+   "status": "verify",
+   "checked": "2026-12-28",
+   "summary": "Poser puis reprendre le sac à un endroit précis augmenterait sa valeur. Les sources ne s'accordent pas sur sa fiabilité.",
+   "need": [
+    "Un sac rempli",
+    "Emerald Springs (Kelly County)"
+   ],
+   "steps": [
+    "Sauvegarde manuellement.",
+    "Achète deux hot-dogs au stand (facultatif selon les sources).",
+    "Monte sur la terrasse derrière le stand, dans le triangle de rambarde.",
+    "Dos à la rambarde, pose le sac derrière toi.",
+    "Sans bouger, tourne seulement la caméra jusqu'à l'invite.",
+    "Ramasse : réussi si le personnage ne se baisse pas."
+   ],
+   "warn": "À confirmer.",
+   "src": [
+    {
+     "n": "Stealthy Gaming",
+     "u": "https://stealthygaming.com/gta-6-money-glitch/"
+    },
+    {
+     "n": "Vice City Hustle",
+     "u": "https://www.vicecityhustle.com/guides/gta-6-money-glitches"
+    }
+   ],
+   "place": "gl-hotdog"
+  },
+  {
+   "id": "g-bateau",
+   "cat": "argent",
+   "title": "Sac sur le bateau (Saber Shipping Yard)",
+   "status": "verify",
+   "checked": "2026-12-30",
+   "summary": "Signalé le 29–30 décembre par quelques vidéos de joueurs.",
+   "need": [
+    "Un sac rempli",
+    "Le bateau blanc sur remorque à l'ouest de Saber Shipping Yard"
+   ],
+   "steps": [
+    "Sauvegarde manuellement.",
+    "Passe en caméra 3.",
+    "Pose un pied sur la marche du bateau.",
+    "Pose le sac puis reprends-le.",
+    "Vérifie la valeur avant de recommencer."
+   ],
+   "warn": "Très récent. L'effet des bijoux sur le sac est débattu.",
+   "src": [
+    {
+     "n": "Vice City Hustle",
+     "u": "https://www.vicecityhustle.com/guides/gta-6-money-glitches"
+    }
+   ],
+   "place": null
+  },
+  {
+   "id": "g-voiture",
+   "cat": "vehicules",
+   "title": "Duplication de voitures (Scooter Bros)",
+   "status": "verify",
+   "checked": "2026-12-09",
+   "summary": "Une copie de la voiture sortie resterait dans le garage.",
+   "need": [
+    "Mission « Moses » terminée (appli Scooter Bros)",
+    "Deux véhicules en garage (certains guides : deux garages)",
+    "Jason et Lucia ensemble"
+   ],
+   "steps": [
+    "Sauvegarde manuellement.",
+    "Sors du garage la voiture à copier et reste au volant.",
+    "Attends que la porte se ferme complètement.",
+    "Ouvre Scooter Bros sur le téléphone.",
+    "Demande l'AUTRE véhicule stocké.",
+    "Laisse la cinématique finir, puis retourne au garage."
+   ],
+   "warn": "Des échecs feraient perdre la voiture d'origine.",
+   "src": [
+    {
+     "n": "GAMES.GG",
+     "u": "https://games.gg/grand-theft-auto-vi/guides/gta-6-car-duplication-glitch/"
+    },
+    {
+     "n": "Vice City Hustle",
+     "u": "https://www.vicecityhustle.com/guides/gta-6-money-glitches"
+    }
+   ],
+   "place": null
+  },
+  {
+   "id": "g-god",
+   "cat": "bugs",
+   "title": "« God mode » avec la course de drones",
+   "status": "ok",
+   "checked": "2026-12-21",
+   "summary": "La police et les PNJ ne réagissent plus. Téléphone et roue des armes sont bloqués.",
+   "need": [
+    "250 $",
+    "Un van Top Fun Drones (ex. Washington Island)"
+   ],
+   "steps": [
+    "Sauvegarde manuellement.",
+    "Paie l'entrée au van puis recule avant le départ.",
+    "Bouscule le PNJ à la tablette pour l'énerver.",
+    "Retourne au van et choisis une course normale (pas le mode libre).",
+    "Lance le drone juste avant que le PNJ te pousse.",
+    "Pour annuler : option « Réparer » d'une station-service, pose le drone, maintiens Rond/B."
+   ],
+   "warn": "Si les fonctions restent bloquées, recharge ta sauvegarde.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-how-to-do-the-god-mode-glitch/"
+    },
+    {
+     "n": "Stealthy Gaming",
+     "u": "https://stealthygaming.com/gta-6-money-glitch/"
+    }
+   ],
+   "place": "gl-drone"
+  },
+  {
+   "id": "g-invisible",
+   "cat": "bugs",
+   "title": "Semi-invisibilité (Euroform Automotive)",
+   "status": "verify",
+   "checked": "2026-12-24",
+   "summary": "Les ennemis ignoreraient le personnage entré dans l'atelier. Résultats irréguliers.",
+   "need": [
+    "Jason et Lucia ensemble",
+    "Un véhicule personnel enregistré",
+    "Un second véhicule"
+   ],
+   "steps": [
+    "Sauvegarde manuellement.",
+    "Gare ton véhicule à moitié dans le garage d'Euroform Automotive.",
+    "Prends un second véhicule avec ton partenaire.",
+    "Pousse ton véhicule entièrement dans l'atelier.",
+    "Passe sur Lucia et dis à Jason d'attendre (flèche droite).",
+    "Avec Lucia, approche du véhicule, appuie pour monter et bascule sur Jason pendant l'animation.",
+    "Quitte aussitôt le menu de l'atelier (Rond/B)."
+   ],
+   "warn": "Chutes, noyade et explosions restent mortelles. Une mission annule en général l'effet.",
+   "src": [
+    {
+     "n": "GTALab",
+     "u": "https://www.gtalab.gg/en/news/gta-6-invisibility-glitch-semi-god-mode-guide"
+    },
+    {
+     "n": "ShowGamer",
+     "u": "https://showgamer.com/en/guides/10159-kak-stat-nevidimkoy-v-gta-6-bag-na-nevidimost-i-bessmertie"
+    }
+   ],
+   "place": "gl-euroform"
+  },
+  {
+   "id": "g-tank",
+   "cat": "vehicules",
+   "title": "Enregistrer le tank chez Moses",
+   "status": "verify",
+   "checked": "2026-12-23",
+   "summary": "Permettrait d'enregistrer le tank, normalement refusé. Disparaîtrait après rechargement.",
+   "need": [
+    "Chapitre 2, offre d'enregistrement gratuit de Moses",
+    "Le tank du bunker présidentiel"
+   ],
+   "steps": [
+    "Sauvegarde dans un emplacement séparé.",
+    "Amène le tank devant le garage de Moses.",
+    "Avec une autre voiture, pousse la pile de pneus sous la porte pour qu'elle reste ouverte.",
+    "Glisse le tank dans l'ouverture pour lancer l'enregistrement."
+   ],
+   "warn": "Consomme l'enregistrement gratuit. Risque de rester coincé.",
+   "src": [
+    {
+     "n": "Vice City Times",
+     "u": "https://vicecitytimes.com/news/gta-6-glitches-that-still-work/"
+    },
+    {
+     "n": "LeoniHub",
+     "u": "https://leonihub.com/en/glitches/"
+    }
+   ],
+   "place": "gl-moses"
+  },
+  {
+   "id": "g-thrax",
+   "cat": "bugs",
+   "title": "Astuce : un Thrax au moteur quasi incassable",
+   "status": "verify",
+   "checked": "2026-12-28",
+   "summary": "Des feux accessoires créeraient une barrière invisible à l'avant.",
+   "need": [
+    "Un Truffade Thrax enregistré",
+    "1 050 $"
+   ],
+   "steps": [
+    "Va chez Wasteland Off-Road (Port Gellhorn).",
+    "Lumières > Phares > Feux avant.",
+    "Installe les Sport Hood Lights."
+   ],
+   "warn": "Un seul témoignage à ce jour.",
+   "src": [
+    {
+     "n": "Vice City Times",
+     "u": "https://vicecitytimes.com/news/gta-6-glitches-that-still-work/"
+    }
+   ],
+   "place": null
+  },
+  {
+   "id": "g-sinfrontera",
+   "cat": "argent",
+   "title": "Re-braquer la Sinfrontera National Bank",
+   "status": "verify",
+   "checked": "2026-12-21",
+   "summary": "Après The Cartel Heist, les coffres de bureau rapporteraient environ 10 000 $ chacun. La chambre forte reste fermée.",
+   "need": [
+    "Mission The Cartel Heist terminée",
+    "Un pick-up"
+   ],
+   "steps": [
+    "Sauvegarde manuellement.",
+    "Utilise le hayon du pick-up et un changement de personnage pour passer la vitre.",
+    "Fouille les coffres des bureaux."
+   ],
+   "warn": "Méthode peu détaillée : consulte la source.",
+   "src": [
+    {
+     "n": "Vice City Hustle",
+     "u": "https://www.vicecityhustle.com/guides/gta-6-money-glitches"
+    }
+   ],
+   "place": null
+  },
+  {
+   "id": "g-cheat",
+   "cat": "bugs",
+   "title": "Astuce : codes de triche (ce n'est pas un glitch)",
+   "status": "ok",
+   "checked": "2026-12-30",
+   "summary": "Après la fin de l'histoire, des codes sont disponibles, dont 250 000 $.",
+   "need": [
+    "Histoire terminée"
+   ],
+   "steps": [
+    "Sauvegarde avant.",
+    "Active le code voulu.",
+    "Recharge ensuite ta sauvegarde pour retrouver l'enregistrement et les trophées."
+   ],
+   "warn": "Désactive sauvegarde et trophées pour la session.",
+   "src": [
+    {
+     "n": "Vice City Hustle",
+     "u": "https://www.vicecityhustle.com/guides/gta-6-money-glitches"
+    },
+    {
+     "n": "GTABase",
+     "u": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
+    }
+   ],
+   "place": null
+  },
+  {
+   "id": "g-poser",
+   "cat": "duplication",
+   "title": "Ancien glitch « poser et reprendre le sac »",
+   "status": "patched",
+   "checked": "2026-12-08",
+   "summary": "Corrigé par le patch 1.003.001 (non mentionné dans les notes).",
+   "need": [],
+   "steps": [],
+   "warn": "Ne fonctionne plus à jour.",
+   "src": [
+    {
+     "n": "Stealthy Gaming",
+     "u": "https://stealthygaming.com/gta-6-money-glitch/"
+    },
+    {
+     "n": "Vice City Hustle",
+     "u": "https://www.vicecityhustle.com/guides/gta-6-money-glitches"
+    }
+   ],
+   "place": null
+  },
+  {
+   "id": "g-grange",
+   "cat": "argent",
+   "title": "Grange rouge : sauvegarder et recharger",
+   "status": "patched",
+   "checked": "2026-12-01",
+   "summary": "Boucle de butin près de Hamlet, signalée comme corrigée.",
+   "need": [],
+   "steps": [],
+   "warn": "Statut « probablement corrigé ».",
+   "src": [
+    {
+     "n": "Stealthy Gaming",
+     "u": "https://stealthygaming.com/gta-6-money-glitch/"
+    }
+   ],
+   "place": "gl-grange"
+  }
+ ],
+ "places": [
+  {
+   "id": "m-pipework",
+   "cat": "mission",
+   "name": "Pipework",
+   "region": "Leonida Keys · Key Lento",
+   "x": 400,
+   "y": 868,
+   "info": "Chapitre 1 : Jason va collecter le loyer de Mandy.",
+   "src": [
+    {
+     "n": "The Loadout",
+     "u": "https://theloadout.com/gta-6/characters"
+    },
+    {
+     "n": "PowerPyx – missions",
+     "u": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+    }
+   ]
+  },
+  {
+   "id": "m-swamped",
+   "cat": "mission",
+   "name": "Swamped",
+   "region": "Leonida Keys · Key Lento",
+   "x": 428,
+   "y": 884,
+   "info": "Chapitre 1, contact Brian Heder. Dis la vérité à Lucia sur la retraite de Brian.",
+   "src": [
+    {
+     "n": "Space4Games",
+     "u": "https://space4games.com/en/games-en/gta-6-all-missions-chapters-story-progress/"
+    },
+    {
+     "n": "GTABase",
+     "u": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
+    }
+   ]
+  },
+  {
+   "id": "m-impound",
+   "cat": "mission",
+   "name": "Unwanted Attention",
+   "region": "Hamlet · fourrière",
+   "x": 470,
+   "y": 706,
+   "info": "Chapitre 1. La Phoenix est suspendue à une dépanneuse à la fourrière de la police.",
+   "src": [
+    {
+     "n": "gta.guide – véhicules",
+     "u": "https://gta.guide/gta-6/guides/rare-vehicles"
+    },
+    {
+     "n": "PowerPyx – missions",
+     "u": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+    }
+   ]
+  },
+  {
+   "id": "m-lawyer",
+   "cat": "mission",
+   "name": "Lawyer Up (Abe Gonzalez)",
+   "region": "Vice City · Downtown",
+   "x": 720,
+   "y": 602,
+   "info": "Chapitre 4 : rencontre avec l'avocat Abe Gonzalez.",
+   "src": [
+    {
+     "n": "The Loadout",
+     "u": "https://theloadout.com/gta-6/characters"
+    }
+   ]
+  },
+  {
+   "id": "a-scooter",
+   "cat": "annexe",
+   "name": "Shirley : rhum et scooter (manquables)",
+   "region": "Key Lento",
+   "x": 378,
+   "y": 884,
+   "info": "Deux missions disponibles au chapitre 1 uniquement.",
+   "src": [
+    {
+     "n": "PowerPyx – annexes",
+     "u": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+    }
+   ]
+  },
+  {
+   "id": "a-kirk",
+   "cat": "annexe",
+   "name": "Kirk : chasse au Skunk Ape",
+   "region": "Hamlet · Skeeter's Bar",
+   "x": 448,
+   "y": 690,
+   "info": "Quêtes annexes du chapitre 1, certaines de nuit.",
+   "src": [
+    {
+     "n": "PowerPyx – annexes",
+     "u": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+    },
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "a-kyle",
+   "cat": "annexe",
+   "name": "Kyle : ferme McKittrick",
+   "region": "Kelly County",
+   "x": 330,
+   "y": 310,
+   "info": "Quêtes à partir du chapitre 2. L'avion Mallard se débloque après.",
+   "src": [
+    {
+     "n": "PowerPyx – annexes",
+     "u": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+    },
+    {
+     "n": "gta.guide – véhicules",
+     "u": "https://gta.guide/gta-6/guides/rare-vehicles"
+    }
+   ]
+  },
+  {
+   "id": "a-tourists",
+   "cat": "annexe",
+   "name": "Alvan : touristes disparus",
+   "region": "Port Gellhorn · Starlet Motel",
+   "x": 235,
+   "y": 280,
+   "info": "À partir du chapitre 2, regarde les affiches à la réception.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "a-yasmani",
+   "cat": "annexe",
+   "name": "Yasmani : braquages",
+   "region": "Vice City · Little Cuba",
+   "x": 680,
+   "y": 632,
+   "info": "Chapitre 3. Receleur de bijoux et billets marqués.",
+   "src": [
+    {
+     "n": "PowerPyx – annexes",
+     "u": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+    },
+    {
+     "n": "The Loadout",
+     "u": "https://theloadout.com/gta-6/characters"
+    }
+   ]
+  },
+  {
+   "id": "s-ufo",
+   "cat": "secret",
+   "name": "Enlèvement OVNI",
+   "region": "Kelly County · près du Starlet Motel",
+   "x": 205,
+   "y": 250,
+   "info": "Va seul, de nuit (après 2 h) au nord-ouest du motel et cherche la voiture qui clignote.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    },
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "s-alien",
+   "cat": "secret",
+   "name": "Laboratoire extraterrestre",
+   "region": "South Point Airfield, sud de Hamlet",
+   "x": 462,
+   "y": 746,
+   "info": "Se débloque après l'enlèvement OVNI.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    },
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "s-skunk",
+   "cat": "secret",
+   "name": "Skunk Ape",
+   "region": "Grassrivers · Cottonmouth Lake",
+   "x": 430,
+   "y": 640,
+   "info": "Au sud de Hamlet, dans les marais autour du lac.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    },
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "s-egg",
+   "cat": "secret",
+   "name": "L'œuf littéral",
+   "region": "Bluegrass Radio Mast, nord de Hamlet",
+   "x": 505,
+   "y": 655,
+   "info": "Grimpe au sommet, prends un œuf peint dans le nid et lance-le.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    },
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "s-portal",
+   "cat": "secret",
+   "name": "Portail vers Vice City 2002",
+   "region": "Key Lento · Badger R&D Radio Tower",
+   "x": 455,
+   "y": 858,
+   "info": "Énigme de 12 sous-stations LPL puis réacteur 2 de Turtle Head (19 h–6 h). Récompense liée à Tommy Vercetti.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    },
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "s-scarface",
+   "cat": "secret",
+   "name": "Chambre Scarface",
+   "region": "Vice City · Ocean Beach, Sunlite Motel",
+   "x": 790,
+   "y": 628,
+   "info": "Visite entre 12 h et 13 h.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    },
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "s-dexter",
+   "cat": "secret",
+   "name": "Appartement de Dexter",
+   "region": "Washington Island · Trinity Apartments",
+   "x": 772,
+   "y": 668,
+   "info": "Fouille le toit puis les docks voisins.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    },
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "s-it",
+   "cat": "secret",
+   "name": "Clin d'œil à « Ça »",
+   "region": "Ocean Beach · immeuble Haymarket",
+   "x": 806,
+   "y": 598,
+   "info": "Prends l'ascenseur près du ballon rouge.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "s-hat",
+   "cat": "secret",
+   "name": "Chapeau d'Arthur Morgan",
+   "region": "Port Gellhorn sud · Orchard Avenue",
+   "x": 215,
+   "y": 355,
+   "info": "Vide-grenier devant la maison bleue.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    },
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "s-satan",
+   "cat": "secret",
+   "name": "Combat contre Satan",
+   "region": "Port Gellhorn nord",
+   "x": 222,
+   "y": 210,
+   "info": "Au garage ouvert des métalleux, de nuit, chapitre 2 ou plus.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "s-ghost",
+   "cat": "secret",
+   "name": "La fille fantôme",
+   "region": "Route à l'ouest du lac Tallaloko",
+   "x": 495,
+   "y": 250,
+   "info": "Seul avec un véhicule personnel, 21 h–5 h, sans niveau de recherche.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "s-glide",
+   "cat": "secret",
+   "name": "The Gliding Man",
+   "region": "Mount Kalaga · tours de guet",
+   "x": 470,
+   "y": 95,
+   "info": "Suis les journaux des tours de guet. Code du cabanon rapporté : 69185. Mystère non résolu.",
+   "src": [
+    {
+     "n": "GameSpot",
+     "u": "https://www.gamespot.com/articles/gta-6-gliding-man-firewatch-towers-lummox-county/"
+    },
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "s-meteor",
+   "cat": "secret",
+   "name": "Météorite de Kalaga",
+   "region": "Campement au sud du barrage Dawson",
+   "x": 540,
+   "y": 160,
+   "info": "Cratère fumant près d'un campement abîmé.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    },
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "s-monument",
+   "cat": "secret",
+   "name": "Monument de Manifest Canyon",
+   "region": "Kelly County nord",
+   "x": 300,
+   "y": 215,
+   "info": "Lié au mystère du culte des quatre cavaliers.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "s-mario",
+   "cat": "secret",
+   "name": "Bloc Super Mario",
+   "region": "Près de Moreau (Lummox County)",
+   "x": 600,
+   "y": 190,
+   "info": "Utilise le bang dans les ruines de l'usine à papier puis saute dans le bloc.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    },
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "s-dogisland",
+   "cat": "secret",
+   "name": "Île aux chiens",
+   "region": "Gambit Bay",
+   "x": 560,
+   "y": 900,
+   "info": "Nage loin de ton bateau, prends le jet-ski de Cool Dog et suis les chiens.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "s-flush",
+   "cat": "secret",
+   "name": "The Final Flush",
+   "region": "Corsair Key",
+   "x": 490,
+   "y": 842,
+   "info": "Scanne l'affiche QR des toilettes publiques avec WAiNK.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    },
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "l-kraken",
+   "cat": "lieu",
+   "name": "Épave USS Kraken",
+   "region": "Fond marin au sud-est de Gloriana Key",
+   "x": 545,
+   "y": 942,
+   "info": "Équipement de plongée nécessaire.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "l-sos",
+   "cat": "lieu",
+   "name": "SOS Island",
+   "region": "Leonida Bay",
+   "x": 340,
+   "y": 790,
+   "info": "Île marquée SOS, accessible en bateau.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "l-rail",
+   "cat": "lieu",
+   "name": "Entrepôt d'armes secret",
+   "region": "Sous le pont ferroviaire Bluegrass",
+   "x": 530,
+   "y": 625,
+   "info": "Portes bleues verrouillées.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "w-vf5",
+   "cat": "arme",
+   "name": "Crabshack VF5",
+   "region": "Marais de Pelican Valley",
+   "x": 395,
+   "y": 585,
+   "info": "Avant-poste abandonné : PC « CLEAVES », coffre 0072, porte 0212.",
+   "src": [
+    {
+     "n": "OutputLag – armes",
+     "u": "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+    },
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "w-w22",
+   "cat": "arme",
+   "name": "Kingfishers W-22",
+   "region": "Île de Wetman Bay",
+   "x": 345,
+   "y": 700,
+   "info": "Étui dans la cabane de pêche, gardée. Accès en bateau.",
+   "src": [
+    {
+     "n": "OutputLag – armes",
+     "u": "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+    }
+   ]
+  },
+  {
+   "id": "w-type9",
+   "cat": "arme",
+   "name": "Conspiracist Type 9",
+   "region": "Vice City ouest · Balsero",
+   "x": 642,
+   "y": 585,
+   "info": "Bunker sous la remorque à antenne satellite, trappe à l'arrière.",
+   "src": [
+    {
+     "n": "OutputLag – armes",
+     "u": "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+    }
+   ]
+  },
+  {
+   "id": "w-kz59",
+   "cat": "arme",
+   "name": "Drug Mule KZ-59",
+   "region": "Nord des Riquezas Keys",
+   "x": 310,
+   "y": 842,
+   "info": "Sous une vedette coulée. Plongée requise.",
+   "src": [
+    {
+     "n": "OutputLag – armes",
+     "u": "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+    }
+   ]
+  },
+  {
+   "id": "w-knife",
+   "cat": "arme",
+   "name": "Couteau maudit",
+   "region": "Little Hardin Island",
+   "x": 630,
+   "y": 882,
+   "info": "Lis le journal dans la maison en ruine, puis plonge de nuit sur la petite épave.",
+   "src": [
+    {
+     "n": "OutputLag – armes",
+     "u": "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+    },
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  },
+  {
+   "id": "w-sms",
+   "cat": "arme",
+   "name": "Gun Nut SMS-01",
+   "region": "Sud-est de Key Lento",
+   "x": 478,
+   "y": 894,
+   "info": "Étui sur le plan de travail d'une maison de plage. Propriétaire armé.",
+   "src": [
+    {
+     "n": "OutputLag – armes",
+     "u": "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+    }
+   ]
+  },
+  {
+   "id": "w-556",
+   "cat": "arme",
+   "name": "Cockroach Xtreme 556",
+   "region": "Tequesta · Sunrise Motel",
+   "x": 682,
+   "y": 540,
+   "info": "Dans un garage de la cour du motel.",
+   "src": [
+    {
+     "n": "OutputLag – armes",
+     "u": "https://outputlag.com/guides/gta-6-unique-weapons-locations/"
+    }
+   ]
+  },
+  {
+   "id": "v-tank",
+   "cat": "vehicule",
+   "name": "Tank Rhino et jet Lazer",
+   "region": "Mile Zero Air Station (sud-ouest)",
+   "x": 255,
+   "y": 870,
+   "info": "Disponibles après Gone Fishing. Réaction militaire immédiate.",
+   "src": [
+    {
+     "n": "gta.guide – véhicules",
+     "u": "https://gta.guide/gta-6/guides/rare-vehicles"
+    }
+   ]
+  },
+  {
+   "id": "v-duster",
+   "cat": "vehicule",
+   "name": "Biplan Duster",
+   "region": "Boundary Road, près de Key Lento",
+   "x": 420,
+   "y": 826,
+   "info": "Petite piste, dès le chapitre 1.",
+   "src": [
+    {
+     "n": "gta.guide – véhicules",
+     "u": "https://gta.guide/gta-6/guides/rare-vehicles"
+    }
+   ]
+  },
+  {
+   "id": "v-penumbra",
+   "cat": "vehicule",
+   "name": "Penumbra « Fast & Furious »",
+   "region": "Vespucci Island · garage d'une villa",
+   "x": 748,
+   "y": 575,
+   "info": "Accessible dès le mode libre.",
+   "src": [
+    {
+     "n": "gta.guide – véhicules",
+     "u": "https://gta.guide/gta-6/guides/rare-vehicles"
+    },
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "v-ecto",
+   "cat": "vehicule",
+   "name": "Ecto-1",
+   "region": "Capri · Fortuna Street",
+   "x": 815,
+   "y": 690,
+   "info": "Maison décorée pour Halloween.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "v-charger",
+   "cat": "vehicule",
+   "name": "Charger de Dom",
+   "region": "Grayson, près de la voie ferrée",
+   "x": 690,
+   "y": 672,
+   "info": "Derrière une maison.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "v-barbie",
+   "cat": "vehicule",
+   "name": "Voiture Barbie",
+   "region": "Sud de Waning Sands",
+   "x": 765,
+   "y": 520,
+   "info": "Devant une villa rose.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "v-christine",
+   "cat": "vehicule",
+   "name": "Christine",
+   "region": "Nord de Leonard County",
+   "x": 500,
+   "y": 330,
+   "info": "Garage face à une ferme.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "v-moto",
+   "cat": "vehicule",
+   "name": "Western Nightblade",
+   "region": "Ambrosia · base du MC",
+   "x": 525,
+   "y": 390,
+   "info": "Chapitre 2, commande de Moses.",
+   "src": [
+    {
+     "n": "gta.guide – véhicules",
+     "u": "https://gta.guide/gta-6/guides/rare-vehicles"
+    }
+   ]
+  },
+  {
+   "id": "v-jet",
+   "cat": "vehicule",
+   "name": "Jet privé Cellerica",
+   "region": "Nord de Belville",
+   "x": 585,
+   "y": 345,
+   "info": "Après les missions d'Andy.",
+   "src": [
+    {
+     "n": "gta.guide – véhicules",
+     "u": "https://gta.guide/gta-6/guides/rare-vehicles"
+    }
+   ]
+  },
+  {
+   "id": "gl-echelle",
+   "cat": "glitch",
+   "name": "Glitch de l'échelle",
+   "region": "Vice City nord · Crosstown Cutz",
+   "x": 722,
+   "y": 540,
+   "info": "Voir le tutoriel dans Glitchs.",
+   "src": [
+    {
+     "n": "Stealthy Gaming",
+     "u": "https://stealthygaming.com/gta-6-money-glitch/"
+    }
+   ]
+  },
+  {
+   "id": "gl-hotdog",
+   "cat": "glitch",
+   "name": "Glitch des hot-dogs",
+   "region": "Emerald Springs (Kelly County)",
+   "x": 285,
+   "y": 385,
+   "info": "Voir le tutoriel dans Glitchs.",
+   "src": [
+    {
+     "n": "Stealthy Gaming",
+     "u": "https://stealthygaming.com/gta-6-money-glitch/"
+    }
+   ]
+  },
+  {
+   "id": "gl-drone",
+   "cat": "glitch",
+   "name": "God mode drone",
+   "region": "Washington Island",
+   "x": 750,
+   "y": 688,
+   "info": "Van Top Fun Drones.",
+   "src": [
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-how-to-do-the-god-mode-glitch/"
+    }
+   ]
+  },
+  {
+   "id": "gl-euroform",
+   "cat": "glitch",
+   "name": "Invisibilité Euroform",
+   "region": "Vice City",
+   "x": 700,
+   "y": 570,
+   "info": "Atelier Euroform Automotive (position dans la ville non précisée).",
+   "src": [
+    {
+     "n": "GTALab",
+     "u": "https://www.gtalab.gg/en/news/gta-6-invisibility-glitch-semi-god-mode-guide"
+    }
+   ]
+  },
+  {
+   "id": "gl-moses",
+   "cat": "glitch",
+   "name": "Tank chez Moses",
+   "region": "Port Gellhorn",
+   "x": 255,
+   "y": 320,
+   "info": "Garage de Moses.",
+   "src": [
+    {
+     "n": "Vice City Times",
+     "u": "https://vicecitytimes.com/news/gta-6-glitches-that-still-work/"
+    }
+   ]
+  },
+  {
+   "id": "gl-grange",
+   "cat": "glitch",
+   "name": "Grange rouge (corrigé)",
+   "region": "Sud de Vice-Dale, est de Hamlet",
+   "x": 590,
+   "y": 700,
+   "info": "Corrigé : conservé pour mémoire.",
+   "src": [
+    {
+     "n": "Stealthy Gaming",
+     "u": "https://stealthygaming.com/gta-6-money-glitch/"
+    }
+   ]
+  }
+ ],
+ "characters": [
+  {
+   "id": "c-jason",
+   "name": "Jason Duval",
+   "role": "Protagoniste jouable",
+   "desc": "Ancien militaire pris dans le trafic de drogue des Keys. Il travaille pour Brian Heder, qui le loge. Profil criminel propre à surveiller : il pèse sur la fin.",
+   "src": [
+    {
+     "n": "Vandal",
+     "u": "https://vandal.elespanol.com/en/grand-theft-auto-6/grand-theft-auto-6-characters.html"
+    },
+    {
+     "n": "MetaForge",
+     "u": "https://metaforge.app/gta-6/gta-6-endings-how-to-get-every-ending"
+    }
+   ],
+   "spoiler": false,
+   "actor": null,
+   "group": "Protagonistes"
+  },
+  {
+   "id": "c-lucia",
+   "name": "Lucia Caminos",
+   "role": "Protagoniste jouable",
+   "desc": "Élevée à Liberty City, passée par le pénitencier de Leonida, en liberté conditionnelle au début. Elle aspire à une vie tranquille.",
+   "src": [
+    {
+     "n": "Vandal",
+     "u": "https://vandal.elespanol.com/en/grand-theft-auto-6/grand-theft-auto-6-characters.html"
+    }
+   ],
+   "spoiler": false,
+   "actor": null,
+   "group": "Protagonistes"
+  },
+  {
+   "id": "c-tomas",
+   "name": "Tomás « Tommy » Caminos",
+   "role": "Famille",
+   "desc": "Fils de Lucia et Jason. Jason ignore son existence au début ; l'enfant est confié à la tante de Lucia.",
+   "src": [
+    {
+     "n": "The Loadout",
+     "u": "https://theloadout.com/gta-6/characters"
+    }
+   ],
+   "spoiler": true,
+   "actor": null,
+   "group": "Protagonistes"
+  },
+  {
+   "id": "c-cal",
+   "name": "Cal Hampton",
+   "role": "Ami de Jason",
+   "desc": "Associé de Brian, amateur de théories du complot qui écoute les fréquences des garde-côtes.",
+   "src": [
+    {
+     "n": "Vandal",
+     "u": "https://vandal.elespanol.com/en/grand-theft-auto-6/grand-theft-auto-6-characters.html"
+    }
+   ],
+   "spoiler": false,
+   "actor": null,
+   "group": "Histoire"
+  },
+  {
+   "id": "c-brian",
+   "name": "Brian Heder",
+   "role": "Trafiquant",
+   "desc": "Patron et propriétaire de Jason au début de l'histoire.",
+   "src": [
+    {
+     "n": "Vandal",
+     "u": "https://vandal.elespanol.com/en/grand-theft-auto-6/grand-theft-auto-6-characters.html"
+    }
+   ],
+   "spoiler": false,
+   "actor": null,
+   "group": "Histoire"
+  },
+  {
+   "id": "c-lori",
+   "name": "Lori Heder",
+   "role": "Entourage",
+   "desc": "Troisième femme de Brian, à l'aise avec les armes.",
+   "src": [
+    {
+     "n": "Vandal",
+     "u": "https://vandal.elespanol.com/en/grand-theft-auto-6/grand-theft-auto-6-characters.html"
+    }
+   ],
+   "spoiler": false,
+   "actor": null,
+   "group": "Histoire"
+  },
+  {
+   "id": "c-boobie",
+   "name": "Boobie Ike",
+   "role": "Entrepreneur",
+   "desc": "Magnat de l'immobilier, patron du Jack of Hearts, produit de la musique avec Dre'Quan.",
+   "src": [
+    {
+     "n": "Vandal",
+     "u": "https://vandal.elespanol.com/en/grand-theft-auto-6/grand-theft-auto-6-characters.html"
+    }
+   ],
+   "spoiler": false,
+   "actor": null,
+   "group": "Histoire"
+  },
+  {
+   "id": "c-drequan",
+   "name": "Dre'Quan Priest",
+   "role": "Producteur",
+   "desc": "Associé de Boobie, venu de la rue, concentré sur la musique.",
+   "src": [
+    {
+     "n": "Vandal",
+     "u": "https://vandal.elespanol.com/en/grand-theft-auto-6/grand-theft-auto-6-characters.html"
+    }
+   ],
+   "spoiler": false,
+   "actor": null,
+   "group": "Histoire"
+  },
+  {
+   "id": "c-dimez",
+   "name": "Real Dimez (Bae-Luxe et Roxy)",
+   "role": "Duo de rap",
+   "desc": "Deux amies d'enfance très présentes sur les réseaux, signées chez Only Raw Records.",
+   "src": [
+    {
+     "n": "Vandal",
+     "u": "https://vandal.elespanol.com/en/grand-theft-auto-6/grand-theft-auto-6-characters.html"
+    },
+    {
+     "n": "Game Informer",
+     "u": "https://www.gameinformer.com/2025/05/06/rockstar-details-9-of-grand-theft-auto-vis-presumably-many-many-characters"
+    }
+   ],
+   "spoiler": false,
+   "actor": null,
+   "group": "Histoire"
+  },
+  {
+   "id": "c-raul",
+   "name": "Raul Bautista",
+   "role": "Braqueur",
+   "desc": "Braqueur de banques expérimenté qui recrute pour ses coups.",
+   "src": [
+    {
+     "n": "Vandal",
+     "u": "https://vandal.elespanol.com/en/grand-theft-auto-6/grand-theft-auto-6-characters.html"
+    }
+   ],
+   "spoiler": false,
+   "actor": null,
+   "group": "Histoire"
+  },
+  {
+   "id": "c-stefanie",
+   "name": "Stefanie",
+   "role": "Travailleuse sociale",
+   "desc": "Suit la liberté conditionnelle de Lucia.",
+   "src": [
+    {
+     "n": "Vandal",
+     "u": "https://vandal.elespanol.com/en/grand-theft-auto-6/grand-theft-auto-6-characters.html"
+    }
+   ],
+   "spoiler": false,
+   "actor": null,
+   "group": "Histoire"
+  },
+  {
+   "id": "c-phil",
+   "name": "Phil Cassidy",
+   "role": "Armurier",
+   "desc": "Patron d'Ammu-Nation ; différent du personnage des anciens épisodes.",
+   "src": [
+    {
+     "n": "Vandal",
+     "u": "https://vandal.elespanol.com/en/grand-theft-auto-6/grand-theft-auto-6-characters.html"
+    }
+   ],
+   "spoiler": false,
+   "actor": null,
+   "group": "Histoire"
+  },
+  {
+   "id": "c-mandy",
+   "name": "Mandy",
+   "role": "Locataire de Brian",
+   "desc": "Voisine à Key Lento, rencontrée pendant Pipework. Attirée par Jason ; aucune romance possible.",
+   "src": [
+    {
+     "n": "The Loadout",
+     "u": "https://theloadout.com/gta-6/characters"
+    }
+   ],
+   "spoiler": false,
+   "actor": "Lexie Shoaibi",
+   "group": "Histoire"
+  },
+  {
+   "id": "c-yasmani",
+   "name": "Yasmani Cabrera",
+   "role": "Receleur",
+   "desc": "Tient une boutique à Little Cuba, rachète bijoux et billets marqués, donne des braquages.",
+   "src": [
+    {
+     "n": "HeistAtlas",
+     "u": "https://heistatlas.com/en/database/characters/"
+    }
+   ],
+   "spoiler": false,
+   "actor": "Hiram Delgado",
+   "group": "Histoire"
+  },
+  {
+   "id": "c-abe",
+   "name": "Abraham « Abe » Gonzalez",
+   "role": "Avocat",
+   "desc": "Dirige le Lucretia Law Group ; Valentina oriente le couple vers lui au chapitre 4.",
+   "src": [
+    {
+     "n": "The Loadout",
+     "u": "https://theloadout.com/gta-6/characters"
+    },
+    {
+     "n": "GTABase – personnages",
+     "u": "https://www.gtabase.com/gta-6/characters/"
+    }
+   ],
+   "spoiler": true,
+   "actor": "Nick Pupo",
+   "group": "Histoire"
+  },
+  {
+   "id": "c-mendez",
+   "name": "Capitaine Aldo Méndez",
+   "role": "Antagoniste",
+   "desc": "Capitaine de police corrompu de Vice City. La décision à son sujet oriente la fin.",
+   "src": [
+    {
+     "n": "GTABase – personnages",
+     "u": "https://www.gtabase.com/gta-6/characters/"
+    }
+   ],
+   "spoiler": true,
+   "actor": "Chris McKinney",
+   "group": "Histoire"
+  }
+ ],
+ "mysteries": [
+  {
+   "id": "y-valise",
+   "kind": "trailer",
+   "title": "La mallette du visuel de la bande-annonce 2",
+   "text": "Sur l'illustration du ponton, Lucia tient une mallette. Depuis la sortie, des joueurs la relient au disque dur et à la statuette de la fin du chapitre 1 (spoiler).",
+   "src": [
+    {
+     "n": "CDKeyPrices",
+     "u": "https://cdkeyprices.uk/news/gta-6-hid-two-big-plot-points-in-plain-sight-before-launch"
+    }
+   ]
+  },
+  {
+   "id": "y-collier",
+   "kind": "trailer",
+   "title": "Le collier « Tomás »",
+   "text": "Visible sur une image d'août 2026, il annonçait l'enfant (spoiler).",
+   "src": [
+    {
+     "n": "CDKeyPrices",
+     "u": "https://cdkeyprices.uk/news/gta-6-hid-two-big-plot-points-in-plain-sight-before-launch"
+    }
+   ]
+  },
+  {
+   "id": "y-chop",
+   "kind": "trailer",
+   "title": "Chop sur un panneau",
+   "text": "Un panneau « attention au chien » reprend le portrait de Chop, le rottweiler de GTA V.",
+   "src": [
+    {
+     "n": "CrashMods",
+     "u": "https://crashmods.com/news/gta-6-secrets-easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "y-petty",
+   "kind": "trailer",
+   "title": "L'autocollant « Petty Forever »",
+   "text": "Hommage à Tom Petty, dont un titre accompagne la première bande-annonce.",
+   "src": [
+    {
+     "n": "CrashMods",
+     "u": "https://crashmods.com/news/gta-6-secrets-easter-eggs/"
+    }
+   ]
+  },
+  {
+   "id": "y-fed",
+   "kind": "théorie",
+   "title": "Jason travaille-t-il avec les fédéraux ?",
+   "text": "Théorie née avant la sortie à partir d'une réplique de la bande-annonce 2.",
+   "src": [
+    {
+     "n": "FandomScoop",
+     "u": "https://fandomscoop.com/gta-6-hidden-details-trailer-2/"
+    }
+   ]
+  },
+  {
+   "id": "y-gliding",
+   "kind": "non résolu",
+   "title": "The Gliding Man",
+   "text": "Une silhouette flottante décrite dans les journaux des guetteurs de Mount Kalaga. Personne n'a trouvé comment la rencontrer. Le lien avec les OVNI n'est qu'une hypothèse.",
+   "src": [
+    {
+     "n": "GameSpot",
+     "u": "https://www.gamespot.com/articles/gta-6-gliding-man-firewatch-towers-lummox-county/"
+    },
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-gliding-man"
+    }
+   ]
+  },
+  {
+   "id": "y-clones",
+   "kind": "non résolu",
+   "title": "Les clones des NoFlushers",
+   "text": "La mission du Dr Merle mène à un bunker de Frampton Island avec un clone mort. L'origine reste inconnue.",
+   "src": [
+    {
+     "n": "GameRant",
+     "u": "https://gamerant.com/gta-6-unsolved-mysteries-explained/"
+    }
+   ]
+  },
+  {
+   "id": "y-cavaliers",
+   "kind": "non résolu",
+   "title": "Le culte des quatre cavaliers",
+   "text": "Statues de chevaux et symboles sur la carte ; leur déchiffrage donne le code 7304.",
+   "src": [
+    {
+     "n": "GameRant",
+     "u": "https://gamerant.com/gta-6-unsolved-mysteries-explained/"
+    }
+   ]
+  },
+  {
+   "id": "y-mandy",
+   "kind": "théorie",
+   "title": "Mandy, tueuse en série ?",
+   "text": "Des indices autour de sa maison nourrissent cette théorie de joueurs. Rien de confirmé.",
+   "src": [
+    {
+     "n": "GTA Scoop",
+     "u": "https://gtascoop.com/wiki/characters/"
+    }
+   ]
+  },
+  {
+   "id": "y-portail",
+   "kind": "résolu",
+   "title": "Le retour à Vice City 2002",
+   "text": "L'énigme des sous-stations ouvre un portail et donne la chemise de Tommy Vercetti.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    },
+    {
+     "n": "KeenGamer",
+     "u": "https://www.keengamer.com/articles/guides/gta-6-all-easter-eggs-secrets-and-locations/"
+    }
+   ]
+  },
+  {
+   "id": "y-ovni",
+   "kind": "résolu",
+   "title": "OVNI et extraterrestre",
+   "text": "L'enlèvement mène à un laboratoire d'aérodrome où l'on libère l'extraterrestre.",
+   "src": [
+    {
+     "n": "GTA Rocks",
+     "u": "https://gtarocks.com/en/news"
+    }
+   ]
+  },
+  {
+   "id": "y-skunk",
+   "kind": "résolu",
+   "title": "Le Skunk Ape",
+   "text": "La version locale de Bigfoot se traque avec Kirk dans les marais.",
+   "src": [
+    {
+     "n": "Duuro Plays",
+     "u": "https://duuro.net/blog/gta-6-easter-eggs"
+    }
+   ]
+  }
+ ],
+ "ending": {
+  "sources": [
+   {
+    "n": "MetaForge",
+    "u": "https://metaforge.app/gta-6/gta-6-endings-how-to-get-every-ending"
+   },
+   {
+    "n": "GTABase",
+    "u": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
+   },
+   {
+    "n": "OutputLag – fins",
+    "u": "https://outputlag.com/guides/gta-6-endings/"
+   },
+   {
+    "n": "Forbes",
+    "u": "https://www.forbes.com/sites/paultassi/2026/12/04/how-to-get-all-known-gta-6-endings-with-the-best-and-worst-one/"
+   },
+   {
+    "n": "PowerPyx – missions",
+    "u": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+   }
+  ],
+  "endings": [
+   {
+    "id": "best",
+    "name": "Two Years Later",
+    "tag": "Meilleure",
+    "req": "Tirer sur Méndez · relation Hot Together · profils propres · 2 000 000 $ d'épargne familiale · Swim for It puis Exit",
+    "out": "Jason sort de prison deux ans plus tard et la famille est réunie."
+   },
+   {
+    "id": "prison",
+    "name": "Jason Takes the Fall",
+    "tag": "Bonne",
+    "req": "Comme la meilleure fin, mais avec moins de 2 000 000 $",
+    "out": "Lucia s'échappe, Jason va en prison."
+   },
+   {
+    "id": "swim",
+    "name": "Failed Escape / Armed Swim",
+    "tag": "Mauvaise",
+    "req": "Swim for It avec un profil Violent ou pire (ou invite Exit manquée)",
+    "out": "La fuite tourne mal."
+   },
+   {
+    "id": "nosur",
+    "name": "No Surrender",
+    "tag": "Mauvaise",
+    "req": "Choisir No Surrender sur le pont",
+    "out": "Jason et Lucia meurent ; la famille de Lucia élève Tomás."
+   },
+   {
+    "id": "rocco",
+    "name": "Fuite avec Rocco",
+    "tag": "Secrète",
+    "req": "Couple séparé · deux profils Professionnels · accepter l'accord de Méndez (500 000 $ minimum)",
+    "out": "Jason s'enfuit avec le chien Rocco."
+   },
+   {
+    "id": "tower",
+    "name": "Stay Down / Defend Jason",
+    "tag": "Sombre",
+    "req": "Accepter l'accord avec Jason Violent ou pire (condition de profil non confirmée)",
+    "out": "Jason est abattu à la tour ; le sort de Lucia dépend du choix."
+   },
+   {
+    "id": "swamp",
+    "name": "Le marais",
+    "tag": "Pire",
+    "req": "Accepter l'accord sans remplir les autres conditions (non confirmé)",
+    "out": "Méndez emmène le couple au marais."
+   }
+  ],
+  "choices": [
+   [
+    "Ch. 1 · Hey Arnold!",
+    "Épargner Arnold",
+    "Garde le profil propre ; un SMS de Brian avec 10 000 $ suit. Tirer fait passer Jason à « Hardened ».",
+    "reco"
+   ],
+   [
+    "Ch. 1 · Island Dreams",
+    "Harponner le requin",
+    "Sauve Dobbs, effet positif rapporté.",
+    "reco"
+   ],
+   [
+    "Ch. 1 · Swamped",
+    "Parler à Lucia de la retraite de Brian",
+    "Se taire nuit à la relation plus tard.",
+    "reco"
+   ],
+   [
+    "Ch. 1 · Day Release",
+    "Jet-ski avec Jason, puis se tenir la main au saut",
+    "Les deux aident la relation.",
+    "reco"
+   ],
+   [
+    "Ch. 1 · Pipework",
+    "Mandy : provoquer ou apaiser",
+    "Effet sur la fin non établi.",
+    "info"
+   ],
+   [
+    "Ch. 3 · Safe Word",
+    "Dire non au réalisateur",
+    "Accepter pèse sur la relation avec Lucia.",
+    "reco"
+   ],
+   [
+    "Final · Protective Custody",
+    "Tirer sur Méndez",
+    "Mène au pont. Ne pas tirer puis accepter l'accord mène à la tour ou au marais.",
+    "key"
+   ],
+   [
+    "Final · The End of the Road",
+    "Swim for It, puis Exit",
+    "No Surrender tue le couple. Ne pas rater l'invite Exit.",
+    "key"
+   ]
+  ],
+  "path": [
+   [
+    "lucia",
+    "Entretenir la relation : rendez-vous, activités, cadeaux, courses, travaux à la maison, réponses rapides aux messages."
+   ],
+   [
+    "clean",
+    "Rester « Professional » : peu de violence, pas de morts inutiles. Rester trop longtemps « Psycho » devient définitif (Irredeemable)."
+   ],
+   [
+    "save",
+    "Verser 2 000 000 $ sur l'épargne familiale (appli BuckMe). Les dépôts ne se retirent pas."
+   ],
+   [
+    "abe",
+    "Chapitre 5 : payer les honoraires d'Abe (150 000 $) avant Protective Custody."
+   ],
+   [
+    "slot",
+    "Faire une sauvegarde manuelle avant Protective Custody (point de non-retour, pas de rejouabilité des missions)."
+   ],
+   [
+    "shoot",
+    "Tirer sur Méndez."
+   ],
+   [
+    "swim",
+    "Choisir Swim for It, puis appuyer sur Exit."
+   ]
+  ],
+  "missable": [
+   [
+    "Ch. 1",
+    "Get Shirley's Rum"
+   ],
+   [
+    "Ch. 1",
+    "Steal the Scooter"
+   ],
+   [
+    "Ch. 1",
+    "Meditate with Lucia (seconde chance au ch. 2 selon une source)"
+   ],
+   [
+    "Ch. 1",
+    "Ring the Bell!"
+   ],
+   [
+    "Ch. 3",
+    "Race Against Yago (chronométrée)"
+   ],
+   [
+    "Ch. 4",
+    "Pool Day"
+   ],
+   [
+    "Ch. 4",
+    "This Is a Free Call From… (Shayna, Lucia)"
+   ]
+  ],
+  "allies": "Aide confirmée qui compte : sauver Dobbs et épargner Arnold. Les séries Kirk, Kyle, Alvan, Yago, Dr Merle, Freddie, Police de Capri, Dodos Rising, Papa Audacity et Pilot Pete comptent pour le trophée des annexes, sans effet connu sur la fin."
+ }
+}
