@@ -78,25 +78,68 @@ const BASE=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
 <text x="400" y="130">MOUNT KALAGA</text><text x="240" y="178">PORT GELLHORN</text><text x="540" y="455">AMBROSIA</text><text x="420" y="552">GRASSRIVERS</text><text x="722" y="495">VICE CITY</text><text x="390" y="945">LEONIDA KEYS</text></g>
 <g fill="#8d7a95" font-family="sans-serif" font-size="18" text-anchor="middle"><text x="400" y="155">Lummox County</text><text x="240" y="200">Kelly County</text><text x="540" y="478">Leonard County</text><text x="420" y="575">Mariana County</text><text x="722" y="473">Vice-Dale County</text><text x="850" y="930">Atlantique</text><text x="90" y="560">Golfe</text></g></svg>`;
 const mine=()=>store.get('pins',[]);
-function carte(){
+/* Carte officielle importée par l'utilisateur : reste dans IndexedDB sur l'appareil */
+const idb=(mode,fn)=>new Promise((ok,ko)=>{const o=indexedDB.open('gta6',1);o.onupgradeneeded=()=>o.result.createObjectStore('f');o.onerror=()=>ko(o.error);
+ o.onsuccess=()=>{const t=o.result.transaction('f',mode),r=fn(t.objectStore('f'));t.oncomplete=()=>{o.result.close();ok(r.result)};t.onerror=t.onabort=()=>ko(t.error)}});
+const getMap=()=>idb('readonly',x=>x.get('map')).catch(()=>null);
+const REFS=[['Vice City',720,590],['Port Gellhorn',240,290],['Key Lento (dans les Keys)',400,870]];
+function solve(src,dst){ // affine à 3 points : renvoie (x,y) -> a*x+b*y+c
+ const [[x1,y1],[x2,y2],[x3,y3]]=src, det=x1*(y2-y3)-y1*(x2-x3)+(x2*y3-x3*y2);
+ if(Math.abs(det)<1e-6)return null;
+ const [d1,d2,d3]=dst;
+ return [(d1*(y2-y3)-y1*(d2-d3)+(d2*y3-d3*y2))/det,(x1*(d2-d3)-d1*(x2-x3)+(x2*d3-x3*d2))/det,(x1*(y2*d3-y3*d2)-y1*(x2*d3-x3*d2)+d1*(x2*y3-x3*y2))/det]}
+function calibrate(pts){const src=REFS.map(r=>[r[1],r[2]]);const u=solve(src,pts.map(p=>p[0])),v=solve(src,pts.map(p=>p[1]));
+ const det=u&&v?u[0]*v[1]-u[1]*v[0]:0;return Math.abs(det)>1e-9?{u,v}:null}
+async function importMap(file){
+ if(!file)return;toast('Préparation de la carte…');
+ const link=URL.createObjectURL(file);
+ try{const img=new Image();img.src=link;await img.decode();
+  const k=Math.min(1,3200/Math.max(img.naturalWidth,img.naturalHeight)),c=document.createElement('canvas');
+  c.width=Math.round(img.naturalWidth*k);c.height=Math.round(img.naturalHeight*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+  const blob=await new Promise(r=>c.toBlob(r,'image/jpeg',.9));if(!blob)throw 0;
+  await idb('readwrite',x=>x.put({blob,w:c.width,h:c.height},'map'));
+  ['mapcal','mapfix'].forEach(n=>{try{localStorage.removeItem('gta6.'+n)}catch{}});render();
+ }catch{toast('Image illisible. Choisis le fichier JPG ou PNG de la carte.')}
+ URL.revokeObjectURL(link)}
+let mapURL=null,drawing=0;
+async function carte(){
+ const turn=++drawing, own=await getMap();
+ if(turn!==drawing||!location.hash.startsWith('#carte'))return;
+ let cal=own?store.get('mapcal',null):null, moving=false, taps=own&&!cal?[]:null;
  state.mapCats=state.mapCats||new Set(Object.keys(MC));
  view.innerHTML=`<h2 class="title">Carte de <span class="g">Leonida</span></h2>
  <div class="chips">${Object.entries(MC).map(([k,v])=>`<button data-mc="${k}" class="${state.mapCats.has(k)?'on':''}">${v[2]} ${v[0]}</button>`).join('')}</div>
- <div id="map"></div><p class="date">Carte schématique dessinée pour l’appli : positions <b>approximatives</b>. Pince pour zoomer ; appui long pour ajouter un repère.</p>
+ <p id="step" class="note" hidden></p><div id="map"></div>
+ <p class="date">${own?'Carte importée, stockée uniquement sur cet appareil. Repères <b>approximatifs</b> : déplace-les pour les corriger.':'Schéma simplifié : positions <b>approximatives</b>.'} Pince pour zoomer ; appui long pour ajouter un repère.</p>
+ ${own?'<button class="ghost" id="move">✋ Déplacer les repères</button><button class="ghost" id="recal">🎯 Recaler les repères</button><button class="ghost" id="unmap">Retirer ma carte</button>'
+ :'<div class="card"><div class="body"><h3>Utiliser la vraie carte</h3><p>1. Sur la page officielle, télécharge « Leonida Map » et enregistre l’image.<br>2. Reviens ici et importe-la.</p><p class="src"><a href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener">Page de téléchargement Rockstar ↗</a></p><label class="btn" style="display:block;text-align:center;border-radius:12px">Importer ma carte<input type="file" id="file" accept="image/*" hidden></label></div></div>'}
  <p class="src">Cartes détaillées externes : <a href="https://www.gtabase.com/gta-6/map/" target="_blank" rel="noopener">GTABase ↗</a><a href="https://gtascoop.com/map/" target="_blank" rel="noopener">GTA Scoop ↗</a></p>`;
- const b=[[0,0],[1000,1000]];
- map=L.map('map',{crs:L.CRS.Simple,minZoom:-1.6,maxZoom:2.5,zoomSnap:.1,attributionControl:false,maxBounds:[[-200,-200],[1200,1200]]});
- L.imageOverlay('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(BASE),b).addTo(map);
- map.fitBounds([[40,120],[960,880]]);
+ const W=own?1000*own.w/own.h:1000, b=[[0,0],[1000,W]];
+ map=L.map('map',{crs:L.CRS.Simple,minZoom:-1.6,maxZoom:2.5,zoomSnap:.1,attributionControl:false,maxBounds:[[-200,-200],[1200,W+200]]});
+ if(mapURL){URL.revokeObjectURL(mapURL);mapURL=null}
+ L.imageOverlay(own?(mapURL=URL.createObjectURL(own.blob)):'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(BASE),b).addTo(map);
+ map.fitBounds(own?b:[[40,120],[960,880]]);
+ const pos=p=>{if(!own)return [1000-p.y,p.x];const f=store.get('mapfix',{})[p.id];const u=f?f[0]:cal.u[0]*p.x+cal.u[1]*p.y+cal.u[2], v=f?f[1]:cal.v[0]*p.x+cal.v[1]*p.y+cal.v[2];return [1000-v*1000,u*W]};
+ const toXY=ll=>{if(!own)return [ll.lng,1000-ll.lat];const du=ll.lng/W-cal.u[2], dv=(1000-ll.lat)/1000-cal.v[2], det=cal.u[0]*cal.v[1]-cal.u[1]*cal.v[0];return [(du*cal.v[1]-cal.u[1]*dv)/det,(cal.u[0]*dv-du*cal.v[0])/det]};
  const layer=L.layerGroup().addTo(map), marks={};
  const icon=c=>L.divIcon({className:'',iconSize:[24,24],iconAnchor:[12,24],html:`<div class="pin" style="background:${MC[c][1]};color:${MC[c][1]}"><span style="color:#000">${MC[c][2]}</span></div>`});
- const draw=()=>{layer.clearLayers();[...C.places,...mine()].filter(p=>state.mapCats.has(p.cat)).forEach(p=>{marks[p.id]=L.marker([1000-p.y,p.x],{icon:icon(p.cat),title:p.name,alt:p.name}).on('click',()=>openPlace(p,draw)).addTo(layer)})};
+ const draw=()=>{layer.clearLayers();if(taps)return;[...C.places,...mine()].filter(p=>state.mapCats.has(p.cat)).forEach(p=>{const m=L.marker(pos(p),{icon:icon(p.cat),title:p.name,alt:p.name,draggable:moving});
+  m.on('click',()=>openPlace(p,draw)).on('dragend',()=>{const l=m.getLatLng(),f=store.get('mapfix',{});f[p.id]=[l.lng/W,(1000-l.lat)/1000];store.set('mapfix',f);toast('Position enregistrée')});marks[p.id]=m.addTo(layer)})};
+ const step=()=>{const e=$('#step');e.hidden=!taps;if(taps)e.innerHTML=`🎯 Calage ${taps.length+1}/3 : zoome puis touche <b>${REFS[taps.length][0]}</b> sur la carte.`};
+ step();
+ map.on('click',e=>{if(!taps)return;taps.push([e.latlng.lng/W,(1000-e.latlng.lat)/1000]);L.circleMarker(e.latlng,{radius:7,color:'#ff2e93',className:'ref'}).addTo(layer);
+  if(taps.length===3){const c=calibrate(taps);layer.clearLayers();if(c){cal=c;store.set('mapcal',c);store.set('mapfix',{});taps=null;draw();toast('Repères placés ✅')}else{taps=[];toast('Points trop alignés, recommence')}}step()});
+ const on=(id,fn)=>{const e=$(id);if(e)e.onclick=fn};
+ if($('#file'))$('#file').onchange=e=>importMap(e.target.files[0]);
+ on('#move',()=>{if(taps)return;moving=!moving;$('#move').textContent=moving?'✅ Terminer le déplacement':'✋ Déplacer les repères';draw()});
+ on('#recal',()=>{taps=[];draw();step();map.fitBounds(b)});
+ on('#unmap',async()=>{const e=$('#unmap');if(!e.dataset.sure){e.dataset.sure=1;e.textContent='Toucher encore pour retirer';return}await idb('readwrite',x=>x.delete('map'));store.set('mapcal',null);store.set('mapfix',{});render()});
  draw();
  $$('[data-mc]').forEach(x=>x.onclick=()=>{const k=x.dataset.mc;state.mapCats.has(k)?state.mapCats.delete(k):state.mapCats.add(k);x.classList.toggle('on');draw()});
- map.on('contextmenu',e=>{const pins=mine();const p={id:'u-'+Date.now(),cat:'perso',name:'Mon repère '+(pins.length+1),region:'Ajouté par toi',x:Math.round(e.latlng.lng),y:Math.round(1000-e.latlng.lat),info:''};
+ map.on('contextmenu',e=>{if(taps)return;const pins=mine(), xy=toXY(e.latlng);const p={id:'u-'+Date.now(),cat:'perso',name:'Mon repère '+(pins.length+1),region:'Ajouté par toi',x:Math.round(xy[0]),y:Math.round(xy[1]),info:''};
   open_(`<h2 class="title">Nouveau repère</h2><input type="search" id="pn" value="${esc(p.name)}"><input type="search" id="pi" placeholder="Note (facultatif)"><button class="btn" id="ps">Enregistrer</button>`);
   $('#ps').onclick=()=>{p.name=$('#pn').value.trim()||p.name;p.info=$('#pi').value.trim();store.set('pins',[...mine(),p]);state.mapCats.add('perso');close_();draw()}});
- if(state.focus){const p=C.places.find(x=>x.id===state.focus);state.focus=null;if(p){state.mapCats.add(p.cat);$(`[data-mc="${p.cat}"]`).classList.add('on');draw();setTimeout(()=>{if(!map)return;map.invalidateSize();map.setView([1000-p.y,p.x],1,{animate:false});openPlace(p,draw)},60)}}
+ if(state.focus){const p=C.places.find(x=>x.id===state.focus);state.focus=null;if(p){state.mapCats.add(p.cat);$(`[data-mc="${p.cat}"]`).classList.add('on');draw();setTimeout(()=>{if(!map)return;map.invalidateSize();if(!taps)map.setView(pos(p),1,{animate:false});openPlace(p,draw)},60)}}
 }
 function openPlace(p,draw){open_(`<span class="tag info">${MC[p.cat][0]}</span><h2 class="title">${esc(p.name)}</h2><p class="date">${esc(p.region)} · position approximative</p><p>${esc(p.info)}</p>
 ${p.cat==='perso'?'<button class="ghost" id="del">Supprimer ce repère</button>':`<p>${fav(p.id,'secret',p.name)} Favori</p>${srcs(p.src)}`}`);
@@ -182,14 +225,14 @@ function reglages(back){
  view.innerHTML=back+`<h2 class="title">Notifications <span class="g">&amp; réglages</span></h2>
 <div class="card"><div class="body"><h3>Alertes actus et glitchs</h3><p>1. Active les notifications ci-dessous.<br>2. Copie la clé affichée.<br>3. Sur GitHub : Settings › Secrets and variables › Actions › New repository secret, nom <b>PUSH_CONFIG</b>.</p>
 <button class="btn" id="push">${cfg?'Réafficher ma clé':'Activer les notifications'}</button><div id="pushout"></div>
-<p class="date">La clé est personnelle : ne la partage pas. Envoi vérifié environ toutes les 30 minutes.</p></div></div>
+<p class="date">La clé est personnelle : ne la partage pas. Vérification prévue toutes les 30 minutes, mais GitHub la retarde souvent de plusieurs heures.</p></div></div>
 <div class="card"><div class="body"><h3>Sources automatiques</h3><p>${live.generated?`Dernière collecte : ${new Date(live.generated).toLocaleString('fr-FR')} · ${ok}/${live.sources.length} sources joignables`:'La collecte automatique démarre une fois l’appli publiée sur GitHub Pages.'}</p>${live.sources.map(s=>`<p>${s.ok?'🟢':'🔴'} ${esc(s.name)} <span class="date">${s.ok?s.count+' article(s)':'injoignable'}</span></p>`).join('')}</div></div>
 <div class="card"><div class="body"><h3>Mes données</h3><p>Favoris, repères et progression restent sur cet iPhone.</p><button class="ghost" id="hide">${spoil?'Masquer à nouveau les spoilers':'Spoilers masqués'}</button><button class="ghost" id="wipe">Effacer mes données</button></div></div>
 <p class="date">Application de fan, non affiliée à Rockstar Games ni à Take-Two. Grand Theft Auto est une marque de Take-Two Interactive.</p>`;
  $('#push').onclick=async()=>{const o=$('#pushout');o.textContent='…';try{const c=await enablePush();o.innerHTML=`<textarea readonly id="key">${esc(JSON.stringify(c))}</textarea><button class="ghost" id="copy">Copier la clé</button>`;
    $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText($('#key').value);toast('Clé copiée')}catch{$('#key').select();toast('Sélectionne puis copie')}}}catch(e){o.innerHTML=`<div class="note">${esc(e.message)}</div>`}};
  $('#hide').onclick=()=>{spoil=false;store.set('spoil',false);toast('Spoilers masqués');reglages(back)};
- $('#wipe').onclick=()=>{const w=$('#wipe');if(w.dataset.sure){['favs','pins','path','sim','votes','spoil','seen'].forEach(k=>{try{localStorage.removeItem('gta6.'+k)}catch{}});favs={};spoil=false;reglages(back);toast('Données effacées')}else{w.dataset.sure=1;w.textContent='Toucher encore pour confirmer'}};
+ $('#wipe').onclick=()=>{const w=$('#wipe');if(w.dataset.sure){['favs','pins','path','sim','votes','spoil','seen'].forEach(k=>{try{localStorage.removeItem('gta6.'+k)}catch{}});favs={};spoil=false;['mapcal','mapfix'].forEach(k=>{try{localStorage.removeItem('gta6.'+k)}catch{}});idb('readwrite',x=>x.delete('map')).catch(()=>{});reglages(back);toast('Données effacées')}else{w.dataset.sure=1;w.textContent='Toucher encore pour confirmer'}};
 }
 
 /* Feuille, navigation */
@@ -198,7 +241,7 @@ function open_(h){lastFocus=document.activeElement;$('#sheetbody').innerHTML=h;c
 function close_(){$('#sheet').hidden=true;document.body.style.overflow='';lastFocus?.focus?.({preventScroll:true})}
 $('#sheet .close').onclick=close_;$('#sheet .back').onclick=close_;
 function render(){
- close_();if(map){map.remove();map=null}
+ drawing++;close_();if(map){map.remove();map=null}
  const [t,sub]=(location.hash.slice(1)||'actus').split('-'), tab={actus,glitchs,carte,fin,plus:()=>plus(sub)}[t]?t:'actus';
  $$('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.t===tab));
  view.style.animation='none';view.offsetHeight;view.style.animation='';

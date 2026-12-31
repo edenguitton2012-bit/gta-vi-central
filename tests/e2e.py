@@ -1,6 +1,10 @@
 import json,threading,functools,http.server,datetime
 from playwright.sync_api import sync_playwright
-H=functools.partial(http.server.SimpleHTTPRequestHandler,directory='site')
+import shutil,tempfile
+# copie du site avec un flux vide : résultats indépendants des actus du jour
+root=tempfile.mkdtemp()+'/site';shutil.copytree('site',root)
+open(root+'/data/live.json','w').write('{"generated":null,"sources":[],"items":[]}')
+H=functools.partial(http.server.SimpleHTTPRequestHandler,directory=root)
 H.log_message=lambda *a:None
 srv=http.server.ThreadingHTTPServer(('127.0.0.1',8765),H);threading.Thread(target=srv.serve_forever,daemon=True).start()
 B='http://127.0.0.1:8765/'
@@ -71,6 +75,14 @@ with sync_playwright() as p:
     pg.goto(B+'#actus');pg.evaluate('navigator.serviceWorker.ready');pg.reload();pg.wait_for_timeout(1200)
     ctx.set_offline(True);pg.reload();pg.wait_for_timeout(1000);check('hors ligne',pg.locator('.card').count()>0)
     ctx.set_offline(False)
+    pg.goto(B+'#carte');pg.wait_for_selector('#file',state='attached');pg.set_input_files('#file','/tmp/fakemap.png')
+    pg.wait_for_selector('#recal');pg.wait_for_timeout(700);check('carte importée, calage demandé',pg.locator('#step').is_visible() and pg.locator('.pin').count()==0)
+    for fx,fy in [(.7,.6),(.3,.3),(.45,.85)]:
+        pg.locator('#map').scroll_into_view_if_needed();r=pg.evaluate("(()=>{const r=document.querySelector('.leaflet-image-layer').getBoundingClientRect();return [r.x,r.y,r.width,r.height]})()")
+        pg.mouse.click(r[0]+r[2]*fx,r[1]+r[3]*fy);pg.wait_for_timeout(500)
+    check('calage -> repères affichés',pg.locator('.pin').count()>=51)
+    pg.reload();pg.wait_for_selector('.pin');check('carte conservée après rechargement',pg.locator('#recal').count()==1)
+    pg.click('#unmap');pg.click('#unmap');pg.wait_for_selector('#file',state='attached');check('retrait de la carte',True)
     errs=[e for e in errs if 'ERR_INTERNET_DISCONNECTED' not in e]
     check('aucune erreur JS '+str(errs[:3]),not errs)
     b.close()
